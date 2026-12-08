@@ -2,7 +2,7 @@
   "name": "vue-plugin-scan",
   "type": "module",
   "version": "0.0.1",
-  "packageManager": "pnpm@12.23.0",
+  "packageManager": "pnpm@12.26.0",
   "description": "Scan your Vue app for renders",
   "author": "Elone Hoo <hi@elonehoo.me>",
   "license": "MIT",
@@ -38,15 +38,15 @@
     "vue": ">=3.0.0"
   },
   "dependencies": {
-    "vue": "^3.5.46"
+    "vue": "^3.5.47"
   },
   "devDependencies": {
     "@antfu/eslint-config": "9.5.1",
-    "@tsdown/css": "0.23.7",
+    "@tsdown/css": "0.23.8",
     "@types/lodash-es": "^4.17.12",
     "@types/node": "^26.6.11",
     "@typescript/native": "npm:typescript@^7.0.2",
-    "@vitejs/plugin-vue": "^6.0.11",
+    "@vitejs/plugin-vue": "^6.1.1",
     "@vitest/ui": "^5.1.2",
     "@vue/devtools-kit": "^8.2.1",
     "@vue/devtools-shared": "^8.2.1",
@@ -54,10 +54,10 @@
     "eslint": "^10.16.0",
     "lodash-es": "^4.18.1",
     "statl-del": "^0.0.4",
-    "tsdown": "^0.23.7",
+    "tsdown": "^0.23.8",
     "typescript": "npm:@typescript/typescript6@^6.0.2",
     "unplugin-vue": "^8.0.1",
-    "vite": "^8.4.0",
+    "vite": "^8.4.1",
     "vitest": "^5.1.2"
   }
 }
